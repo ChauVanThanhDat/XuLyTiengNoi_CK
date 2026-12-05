@@ -1,0 +1,6 @@
+﻿file,true_label,predicted_label,viterbi_log_probability,state_sequence_1_based
+C:\Xử lý tiếng nói CK\NguyenAmKiemThu\34MQP\u.wav,u,u,-2558.8433752535516,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2
+C:\Xử lý tiếng nói CK\NguyenAmKiemThu\32MTP\o.wav,o,o,-2836.0403037441492,1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 3 4 4 4 4 4
+C:\Xử lý tiếng nói CK\NguyenAmKiemThu\39MTS\a.wav,a,a,-3343.7077690971955,1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 3 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+C:\Xử lý tiếng nói CK\NguyenAmKiemThu\38MDS\e.wav,e,e,-2149.672778535457,1 1 1 1 1 1 1 1 1 1 1 1 2 3 4 4 4 4 4 4 4 4 4 4 4 4
+C:\Xử lý tiếng nói CK\NguyenAmKiemThu\37MDS\o.wav,o,o,-2105.642432471659,1 2 2 2 2 2 2 2 2 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 4 4 4

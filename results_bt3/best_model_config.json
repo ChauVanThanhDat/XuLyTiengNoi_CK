@@ -1,0 +1,20 @@
+{
+  "n_mfcc": 26,
+  "n_states": 4,
+  "n_mixes": 1,
+  "validation_accuracy_percent": 96.66666666666667,
+  "test_accuracy_percent": 85.71428571428571,
+  "validation_speakers": [
+    "01MDA",
+    "04MHB",
+    "08MLD",
+    "09MPD",
+    "22MHL",
+    "25MLM"
+  ],
+  "training_speakers": 28,
+  "test_speakers": 14,
+  "training_recordings": 140,
+  "test_recordings": 70,
+  "sample_rate_hz": 16000
+}
