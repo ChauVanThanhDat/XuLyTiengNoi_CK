@@ -1,0 +1,6 @@
+Cấu hình tối ưu: N_MFCC=39, nStates=4, nMixes=2
+Huấn luyện: 140 file / 28 người nói
+Kiểm thử : 70 file / 14 người nói
+Độ chính xác tổng hợp trên tập kiểm thử: 97.14% (68/70)
+Độ chính xác từng nguyên âm: /a/ 92.9%, /e/ 100.0%, /i/ 92.9%, /o/ 100.0%, /u/ 100.0%
+Các file nhận dạng sai: 35MMQ/a.wav→/o/, 42FQT/i.wav→/u/
